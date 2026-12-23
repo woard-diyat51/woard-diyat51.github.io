@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大地资源在线观看高清_高清资源在线播放平台_大地资源网</title>
+<meta name="description" content="大地资源在线观看高清，提供清晰流畅的影视资源在线观看体验。海量分类随心选，多终端播放更便捷，更新及时、播放稳定。">
+<meta name="keywords" content="大地资源在线观看高清,高清资源在线播放,大地资源网,在线观看高清视频">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="大地资源在线观看高清_高清资源在线播放平台_大地资源网">
+<meta property="og:description" content="大地资源在线观看高清，多终端流畅播放，海量分类清晰易懂，更新及时、播放稳定。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1a6d8f;
+  --brand-deep:#0f4a63;
+  --brand-soft:#e6f2f7;
+  --accent:#f08a3c;
+  --ink:#152227;
+  --ink-2:#3c5158;
+  --ink-3:#6b8288;
+  --line:#dbe7ec;
+  --bg:#f5fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,64,82,.08);
+  --shadow-lift:0 14px 40px rgba(19,64,82,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#38a7c9);display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;flex:0 0 auto}
+.nav-toggle{margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-weight:600}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-deep)}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.5rem 4vw 1rem}
+  .main-nav a{padding:.7rem .6rem}
+}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,#0c3f55 0%,#175f7d 55%,#1a6d8f 100%);color:#eaf6fa;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(240,138,60,.28),transparent 55%)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4rem}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffc79a}
+.hero p{color:#c6e2ec;margin:0 0 1.6rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.35rem;font-weight:700;border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s}
+.btn-primary{background:var(--accent);color:#20140a}
+.btn-primary:hover{background:#ffa055;color:#20140a;transform:translateY(-2px);box-shadow:0 10px 26px rgba(240,138,60,.4)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf6fa;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;margin:0;padding:0}
+.hero-stats li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem 1rem}
+.hero-stats strong{display:block;font-size:1.4rem;color:#ffc79a;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#b9dbe6}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 22px 55px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;padding:2.8rem 0 3rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+
+/* sections */
+.section{padding:3.6rem 0}
+.section-head{max-width:48rem;margin-bottom:1.9rem}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand);background:var(--brand-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .7rem;line-height:1.35;color:var(--ink)}
+h3{font-size:1.1rem;margin:0 0 .5rem;color:var(--brand-deep)}
+.lead{color:var(--ink-2);margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lift);border-color:#bcd9e4}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+/* feature list */
+.feature{display:flex;gap:.9rem;align-items:flex-start}
+.feature .ico{flex:0 0 44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:900}
+.feature p{margin:.2rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* media cards */
+.media-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.media-card .thumb{position:relative;overflow:hidden}
+.media-card .thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .35s}
+.media-card:hover .thumb img{transform:scale(1.06)}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(15,74,99,.9);color:#dcf0f7;font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;z-index:1}
+.media-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.media-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.82rem;color:var(--ink-3)}
+.tag{background:var(--brand-soft);color:var(--brand-deep);border-radius:7px;padding:.12rem .5rem;font-size:.76rem;font-weight:700}
+.tag.orange{background:#fdeedd;color:#a95a14}
+
+/* filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.35rem .5rem .35rem .9rem}
+.search-box input{border:0;outline:none;padding:.4rem 0;width:min(46vw,210px);font:inherit;color:var(--ink);background:transparent}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:.4rem .9rem;font-weight:700}
+.search-box button:hover{background:var(--brand-deep)}
+.no-result{padding:2rem;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none}
+
+/* player panel */
+.player-wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:1.4rem}
+@media (max-width:900px){.player-wrap{grid-template-columns:1fr}}
+.player{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#0c2833}
+.player img{aspect-ratio:16/9;object-fit:cover;opacity:.82}
+.player-btn{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(8,34,45,.15),rgba(8,34,45,.62));border:0;width:100%;color:#fff}
+.player-btn span{display:inline-flex;align-items:center;gap:.6rem;background:rgba(240,138,60,.95);color:#20140a;font-weight:800;padding:.7rem 1.4rem;border-radius:999px;transition:transform .2s}
+.player-btn:hover span{transform:scale(1.06)}
+.player-note{font-size:.85rem;color:var(--ink-3);margin:.6rem 0 0}
+.side-list{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.side-list li{display:flex;gap:.75rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;transition:border-color .2s,transform .2s}
+.side-list li:hover{border-color:var(--brand);transform:translateX(4px)}
+.side-list img{width:78px;aspect-ratio:16/10;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.side-list strong{display:block;font-size:.93rem}
+.side-list small{color:var(--ink-3)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.faq-q .plus{color:var(--brand);font-weight:900;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* interactions */
+.react-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.react{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:700;display:inline-flex;align-items:center;gap:.4rem;transition:all .2s}
+.react:hover{border-color:var(--brand);color:var(--brand-deep)}
+.react.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.react.on.fav{background:#c9481f;border-color:#c9481f}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#eaf6fa;padding:.7rem 1.3rem;border-radius:11px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(9,31,40,.6);display:none;place-items:center;padding:1.2rem;z-index:100}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:16px;width:min(560px,94vw);max-height:86vh;overflow:auto;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal h3{margin-bottom:.7rem}
+.modal-close{float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);width:34px;height:34px;border-radius:9px;font-size:1.1rem;font-weight:800}
+.form-row{display:grid;gap:.55rem;margin-top:.9rem}
+.form-row input,.form-row textarea,.form-row select{font:inherit;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;background:#fbfeff;color:var(--ink);width:100%}
+.form-row input:focus,.form-row textarea:focus{border-color:var(--brand);outline:none}
+.hint{font-size:.84rem;color:var(--ink-3)}
+
+/* footer */
+.site-footer{background:#0d3547;color:#b9d5e0;margin-top:1rem;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#eaf6fa;margin:0 0 .8rem;font-size:.98rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#b9d5e0}
+.site-footer a:hover{color:#ffc79a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#93b6c4}
+.to-top{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:900;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+.list-tips li{margin-bottom:.5rem;color:var(--ink-2)}
+.quote{border-left:4px solid var(--accent);background:#fff8f2;padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:var(--ink-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="大地资源在线观看高清">
+      <span class="logo-mark" aria-hidden="true">大</span>
+      <span>大地资源</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#highlights">平台亮点</a></li>
+        <li><a href="#library">资源片库</a></li>
+        <li><a href="#play">高清播放</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#ffd7b3">高清在线 · 稳定流畅</span>
+        <h1>大地资源在线观看高清，<span>让每一次打开都有清晰画面</span></h1>
+        <p>大地资源在线观看高清以“清晰、稳定、好找”为核心，整合剧情、纪录、科普、动画等多元内容，支持手机、平板与电脑多终端打开。页面加载轻快，分类导航清晰，配合智能筛选与搜索，几秒之内就能定位想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览资源片库</a>
+          <a class="btn btn-ghost" href="#play">体验高清播放</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1080P+</strong><span>高清画质在线播放</span></li>
+          <li><strong>12 类</strong><span>细分内容标签体系</span></li>
+          <li><strong>0 等待</strong><span>点开即播免跳转</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=70" alt="大地资源在线观看高清平台的高清播放界面示意，清晰画面与流畅播放体验" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台亮点</span>
+        <h2>为什么选择大地资源在线观看高清</h2>
+        <p class="lead">我们把在线观看高清这件事拆成了四个可感知的细节：清晰度、加载速度、分类逻辑与播放稳定性。以下四点，是大地资源在线观看高清被反复使用的真实原因。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">清</div>
+          <div>
+            <h3>高清画质呈现</h3>
+            <p>自适应码率根据网络状况自动切换，宽带充足时呈现清晰细腻画面，网络波动时优先保证连续播放，不卡顿、不中断。</p>
+          </div>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">快</div>
+          <div>
+            <h3>轻量快速加载</h3>
+            <p>首页与详情页做减法，减少多余脚本与无意义跳转，从点击到出画面通常只需数秒，弱网环境也能获得顺畅体验。</p>
+          </div>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">准</div>
+          <div>
+            <h3>智能分类检索</h3>
+            <p>按年份、题材、清晰度、热度多维度标签聚合，配合关键词搜索与标签筛选，想找什么一查即得，不用层层翻页。</p>
+          </div>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">稳</div>
+          <div>
+            <h3>多终端稳定播放</h3>
+            <p>手机竖屏、平板横屏与电脑桌面均可自适应布局，播放控制器针对移动端做了放大与防误触优化，观看姿势更自由。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library" style="background:linear-gradient(180deg,#eff7fa,#f7fcfd)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">资源片库</span>
+        <h2>在线观看高清资源片库，分类一目了然</h2>
+        <p class="lead">片库按内容属性分为剧情片、纪录片、科普短片、动画与生活方式影像五大方向，每个条目都标注清晰度与更新时间。使用下方标签筛选或搜索框，可即时过滤出你想看的内容。</p>
+      </div>
+
+      <div class="filters">
+        <div class="chips" id="chipBar" role="tablist" aria-label="资源标签筛选">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部资源</button>
+          <button class="chip" data-filter="剧情" role="tab" aria-selected="false">剧情片</button>
+          <button class="chip" data-filter="纪录片" role="tab" aria-selected="false">纪录片</button>
+          <button class="chip" data-filter="科普" role="tab" aria-selected="false">科普短片</button>
+          <button class="chip" data-filter="动画" role="tab" aria-selected="false">动画</button>
+          <button class="chip" data-filter="生活" role="tab" aria-selected="false">生活方式</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索资源名称</label>
+          <input id="searchInput" type="search" placeholder="搜索片名或标签，如：深海" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card media-card" data-tags="纪录片 科普" data-title="深海之下 高清纪录片">
+          <div class="thumb">
+            <span class="badge">1080P</span>
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=800&q=70" alt="深海之下纪录片中的珊瑚礁与蓝色海水，大地资源在线观看高清纪录片资源" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>深海之下</h3>
+            <p>横跨三大洋的深海影像记录，从透光层到深渊带，逐层解读海洋生态的生存规则。</p>
+            <div class="meta"><span class="tag">纪录片</span><span class="tag orange">1080P</span><span>时长 48:20</span></div>
+          </div>
+        </article>
+
+        <article class="card media-card" data-tags="剧情" data-title="山城雨季 高清剧情片">
+          <div class="thumb">
+            <span class="badge">高清</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="山城雨季剧情片中的雨夜街景，大地资源在线观看高清剧情片资源" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>山城雨季</h3>
+            <p>以一场持续的雨季为线索，讲述两代人关于离开与归来，在城市台阶上重逢的故事。</p>
+            <div class="meta"><span class="tag">剧情片</span><span class="tag orange">高清</span><span>时长 92:05</span></div>
+          </div>
+        </article>
+
+        <article class="card media-card" data-tags="科普" data-title="光的形状 科普短片">
+          <div class="thumb">
+            <span class="badge">4K</span>
+            <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=70" alt="光的形状科普短片中透过云层的光束，大地资源在线观看高清科普资源" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>光的形状</h3>
+            <p>用实验与实拍解释折射、散射与衍射，十二分钟看懂身边那些看似普通的光线现象。</p>
+            <div class="meta"><span class="tag">科普短片</span><span class="tag orange">4K</span><span>时长 12:40</span></div>
+          </div>
+        </article>
+
+        <article class="card media-card" data-tags="动画" data-title="纸飞机旅行 动画短片">
+          <div class="thumb">
+            <span class="badge">1080P</span>
+            <img src="https://images.unsplash.com/photo-1478147427282-58a87a120781?auto=format&fit=crop&w=800&q=70" alt="纸飞机旅行动画短片中的天空画面，大地资源在线观看高清动画资源" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>纸飞机旅行</h3>
+            <p>一架纸飞机穿过屋顶、稻田与海面，手绘质感画面搭配轻快节奏，适合全家一起看。</p>
+            <div class="meta"><span class="tag">动画</span><span class="tag orange">1080P</span><span>时长 08:15</span></div>
+          </div>
+        </article>
+
+        <article class="card media-card" data-tags="生活 纪录片" data-title="清晨的炉火 生活方式影像">
+          <div class="thumb">
+            <span class="badge">高清</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="清晨的炉火生活方式影像中的灶台与早餐，大地资源在线观看高清生活影像" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>清晨的炉火</h3>
+            <p>跟随四位手艺人记录他们的清晨，从生火到开张，慢节奏影像呈现专注生活的力量。</p>
+            <div class="meta"><span class="tag">生活方式</span><span class="tag orange">高清</span><span>时长 26:30</span></div>
+          </div>
+        </article>
+
+        <article class="card media-card" data-tags="剧情 生活" data-title="长街尽头 高清剧情片">
+          <div class="thumb">
+            <span class="badge">1080P</span>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="长街尽头剧情片中的城市长街夜景，大地资源在线观看高清影视资源" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>长街尽头</h3>
+            <p>一家开了三十年的修表铺面临拆迁，店主与常客们用最后一个月回忆各自的时间。</p>
+            <div class="meta"><span class="tag">剧情片</span><span class="tag orange">1080P</span><span>时长 76:50</span></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的资源，换个关键词或点击“全部资源”试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="play">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">高清播放</span>
+        <h2>大地资源在线观看高清的播放体验说明</h2>
+        <p class="lead">点击播放按钮即可进入播放器，支持暂停、倍速、清晰度切换与全屏。播放器针对移动端做了手势区划分，左侧滑动调亮度、右侧滑动调音量，减少误触。</p>
+      </div>
+      <div class="player-wrap">
+        <div>
+          <div class="player">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="大地资源在线观看高清播放器界面，展示影片画面与控制条" loading="lazy">
+            <button class="player-btn" id="playerBtn" type="button"><span>▶ 立刻高清播放</span></button>
+          </div>
+          <p class="player-note" id="playerNote">推荐使用 5GHz 无线网络或有线网络，可获得更稳定的高清画质。</p>
+          <div class="react-bar">
+            <button class="react" id="likeBtn" type="button">👍 点赞 <b id="likeCount">1286</b></button>
+            <button class="react fav" id="favBtn" type="button">★ 收藏</button>
+            <button class="react" id="copyBtn" type="button">🔗 复制链接</button>
+            <button class="react" id="shareBtn" type="button">↗ 分享给朋友</button>
+            <button class="react" id="authorBtn" type="button">👤 编辑说明</button>
+          </div>
+        </div>
+        <aside>
+          <h3>继续观看 · 高清推荐</h3>
+          <ul class="side-list">
+            <li>
+              <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=300&q=60" alt="高原之光纪录片缩略图，大地资源在线观看高清推荐" loading="lazy">
+              <div><strong>高原之光</strong><small>纪录片 · 1080P</small></div>
+            </li>
+            <li>
+              <img src="https://images.unsplash.com/photo-1433477155337-9aea4e790195?auto=format&fit=crop&w=300&q=60" alt="风雪归途剧情片缩略图，大地资源在线观看高清推荐" loading="lazy">
+              <div><strong>风雪归途</strong><small>剧情片 · 高清</small></div>
+            </li>
+            <li>
+              <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=300&q=60" alt="城市光影科普短片缩略图，大地资源在线观看高清推荐" loading="lazy">
+              <div><strong>城市光影</strong><small>科普短片 · 4K</small></div>
+            </li>
+            <li>
+              <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=300&q=60" alt="夜色里的星动画片缩略图，大地资源在线观看高清推荐" loading="lazy">
+              <div><strong>夜色里的星</strong><small>动画 · 1080P</small></div>
+            </li>
+          </ul>
+          <p class="quote" style="margin-top:1rem">清晰度并非越高越好，与网络带宽匹配的画质才能带来最顺滑的在线观看高清体验。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" style="background:linear-gradient(180deg,#f7fcfd,#eaf4f8)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>三步完成大地资源在线观看高清</h2>
+        <p class="lead">无论你使用手机、平板还是电脑，观看流程都足够简单。下面从进入页面到稳定播放，给出完整的操作路径与优化建议。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>第一步：打开页面并选择内容</h3>
+          <p style="color:var(--ink-2)">在大地资源首页，你可以直接点击“资源片库”，用标签筛选或搜索框定位想看的内容。搜索支持片名关键词与题材词，输入“深海”“剧情”等词都能得到对应结果，结果会即时刷新，无需刷新整页。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：进入播放并调整画质</h3>
+          <p style="color:var(--ink-2)">点击播放后，播放器会自动检测当前网络并选择合适码率。若带宽充足，可在控制条手动切换到更高清晰度；若出现缓冲，建议先降到高清档位，待网络稳定后再回升，这样在线观看高清会更连贯。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：全屏观看与多端续播</h3>
+          <p style="color:var(--ink-2)">横屏状态下点击全屏按钮，画面会自动铺满屏幕，并隐藏浏览器栏。同一账号在其他终端打开时，可继续观看上次停留的进度，避免重复寻找时间点，让碎片时间也能连贯追看。</p>
+        </article>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>画质与带宽对照建议</h3>
+          <ul class="list-tips">
+            <li><strong>4K 超清：</strong>建议 30Mbps 以上稳定带宽，适合大屏电视与投影。</li>
+            <li><strong>1080P 高清：</strong>建议 10Mbps 以上，手机与平板均可流畅播放。</li>
+            <li><strong>720P 标清：</strong>建议 4Mbps 以上，弱网或移动网络下更省流量。</li>
+            <li><strong>自动模式：</strong>由系统实时判断，适合大多数日常使用场景。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>常见卡顿的排查顺序</h3>
+          <ul class="list-tips">
+            <li>先确认是否为网络波动，可切换至移动网络对比验证。</li>
+            <li>关闭后台正在下载或上传的应用，释放带宽。</li>
+            <li>降低清晰度档位，观察是否恢复连续播放。</li>
+            <li>清理浏览器缓存，或更换浏览器内核重试。</li>
+            <li>确认设备剩余存储空间，空间不足会影响缓冲写入。</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>内容更新节奏</h3>
+          <p style="color:var(--ink-2)">片库每周固定更新，纪录片与科普短片按专题集中上线，剧情片与动画按周滚动补充。每条资源均标注时长与清晰度，更新后会在片库首屏优先展示，方便经常访问的用户快速发现新内容。</p>
+        </article>
+        <article class="card">
+          <h3>观看习惯与健康</h3>
+          <p style="color:var(--ink-2)">建议每观看四十分钟休息五分钟，远眺放松眼部。夜间观看可开启设备的护眼模式或适当降低屏幕亮度，让长时间在线观看高清的过程更舒适，也更有节制。</p>
+        </article>
+        <article class="card">
+          <h3>设备兼容情况</h3>
+          <p style="color:var(--ink-2)">页面适配主流移动浏览器与桌面浏览器，支持触摸操作与键盘操作。平板横屏下为双栏布局，手机为单栏流式布局，电脑端为三栏网格，同一份资源在不同屏幕上都能保持合理的信息密度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于大地资源在线观看高清的疑问解答</h2>
+        <p class="lead">以下问题来自近期的访问咨询，点击任意问题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">大地资源在线观看高清需要注册账号吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">浏览片库与在线观看高清内容无需注册，打开页面即可使用。注册账号的主要作用是记录观看进度、同步收藏列表，并在更换设备后保持个人偏好一致，这部分功能完全可选。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一部资源在不同设备上清晰度不一样？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">清晰度由设备屏幕分辨率、网络带宽与播放器自动策略共同决定。手机上 1080P 已经足够细腻，大屏电视才更需要 4K。系统会自动匹配，也可在播放器控制条中手动覆盖默认选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资源更新频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">片库按周更新，专题类内容如纪录片合集会在固定时间集中上线。你可以在片库页查看每条资源旁的更新时间标记，结合标签筛选快速发现最近上线的条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端观看时如何减少流量消耗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">在移动网络下建议选择 720P 或自动模式，播放器会根据实时网速调整码率。若在 Wi-Fi 环境下观看，则可直接选择高清档位，兼顾画质与流量成本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到某部作品怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以尝试更短的关键词或换用题材词搜索，例如把完整片名拆成两部分。也可以先点击“全部资源”重置筛选，再用标签逐层缩小范围，通常能找到相近内容。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>大地资源在线观看高清</h4>
+        <p style="font-size:.9rem;color:#a7c6d3;margin:0 0 .8rem">专注清晰、稳定、好找的在线观看高清体验。页面轻量、分类清楚、多端一致，让每一次打开都能直接进入想看的内容。</p>
+        <p style="font-size:.85rem;color:#8fb1bf;margin:0">更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#library">剧情片专区</a></li>
+          <li><a href="#library">纪录片合集</a></li>
+          <li><a href="#library">科普短片</a></li>
+          <li><a href="#library">动画与生活方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看帮助</h4>
+        <ul>
+          <li><a href="#guide">三步观看流程</a></li>
+          <li><a href="#play">画质与带宽建议</a></li>
+          <li><a href="#guide">卡顿排查顺序</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#top">返回首页</a></li>
+          <li><a href="#highlights">平台亮点</a></li>
+          <li><a href="#library">资源片库</a></li>
+          <li><a href="#" id="footerSubmit">内容反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大地资源在线观看高清 · 高清资源在线播放平台</span>
+      <span>浏览需遵守当地网络与内容规范</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">信息说明</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大地资源在线观看高清",
+  "alternateName":"大地资源高清在线播放平台",
+  "url":"https://www.example.com/",
+  "description":"大地资源在线观看高清，提供高清影视与纪录内容在线播放，分类清晰、播放稳定、多终端适配。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"大地资源在线观看高清"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      document.querySelectorAll('.main-nav a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .media-card');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(' ');
+      var title = (card.dataset.title || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || tags.join(' ').toLowerCase().indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){
+      var visible = 0;
+      cards.forEach(function(c){ if(c.style.display !== 'none') visible++; });
+      showToast(visible > 0 ? '已筛选出 ' + visible + ' 个相关资源' : '未找到相关资源，请更换关键词');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    showToast(liked ? '感谢点赞，已记录你的偏好' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.innerHTML = faved ? '★ 已收藏' : '★ 收藏';
+    showToast(faved ? '已加入收藏列表' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).then(function(){
+        showToast('分享已完成');
+      }, function(){});
+    } else {
+      showToast('可复制链接后分享给朋友，支持微信与邮件');
+    }
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 编辑说明 */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('编辑说明', 
+      '<p style="color:var(--ink-2)">本页内容由大地资源内容编辑组维护，聚焦高清资源的整理、分类与播放体验说明。</p>' +
+      '<p style="color:var(--ink-2)">编辑原则：每条资源标注清晰度与时长；分类标签保持稳定；观看指南随播放器版本同步更新。</p>' +
+      '<div class="form-row"><span class="hint">最近更新时间：2026 年 12 月 3 日</span></div>'
+    );
+  });
+
+  /* 播放提示 */
+  document.getElementById('playerBtn').addEventListener('click', function(){
+    document.getElementById('playerNote').textContent = '已进入高清播放模式：当前码率自动匹配，可在控制条手动切换清晰度。';
+    showToast('高清播放已开始');
+  });
+
+  /* 投稿/反馈入口 */
+  document.getElementById('footerSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈与投稿',
+      '<p style="color:var(--ink-2)">发现资源分类有误、清晰度不足或希望补充内容方向，可在此提交说明。我们会按顺序核对并更新片库。</p>' +
+      '<div class="form-row"><label for="fbType">反馈类型</label>' +
+      '<select id="fbType"><option>资源纠错</option><option>清晰度反馈</option><option>内容投稿</option><option>播放问题</option></select></div>' +
+      '<div class="form-row"><label for="fbText">具体说明</label><textarea id="fbText" rows="4" placeholder="请描述资源名称与问题细节"></textarea></div>' +
+      '<div class="form-row"><button class="btn btn-primary" id="fbSubmit" type="button">提交反馈</button></div>'
+    );
+    document.getElementById('fbSubmit').addEventListener('click', function(){
+      var t = document.getElementById('fbText').value.trim();
+      if(!t){ showToast('请先填写具体说明'); return; }
+      closeModal();
+      showToast('反馈已提交，感谢你的帮助');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
